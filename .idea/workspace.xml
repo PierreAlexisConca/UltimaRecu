@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1bd3d60e-8511-4c5d-ad7e-bf8d6eeee304" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/service/ReporteService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/view/LoginView.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/view/MenuPrincipal.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/AppLauncher.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/AppLauncher.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/controller/ProductoController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/controller/ProductoController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/database/ConexionBD.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/database/ConexionBD.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/model/ProductoDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/model/ProductoDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/service/ProductoService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/service/ProductoService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/view/FrmProducto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/vallegrade/edu/pe/view/FrmProducto.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/vallegrade/edu/pe/controller/ClientesController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/vallegrade/edu/pe/controller/ProductosController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/vallegrade/edu/pe/view/ClientesView.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/vallegrade/edu/pe/view/ProductosView.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Record" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="33R4dcIB3BzHcb8C68IltMyZdA8" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.App.executor": "Run",
+    "Application.AppLauncher.executor": "Run",
+    "Application.FrmProducto.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/MATHEW/Desktop/Proyecto_Team_8 Eva",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="vallegrade.edu.pe.view" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="folderStructureMVC" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="folderStructureMVC" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1bd3d60e-8511-4c5d-ad7e-bf8d6eeee304" name="Changes" comment="" />
+      <created>1759266638811</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759266638811</updated>
+      <workItem from="1759266640803" duration="1772000" />
+      <workItem from="1759323823703" duration="2211000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
